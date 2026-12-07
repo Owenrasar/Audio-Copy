@@ -46,3 +46,5 @@
 
 # Github Workflows belong to the instructor
 .github
+*.Identifier
+*:Zone.Identifier
